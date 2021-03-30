@@ -2,7 +2,7 @@
 
 ### Spring
 
-* [Controller](Controller-작성-표준)
+* [Controller sample code](Controller-작성-표준)
 * [Service]()
 * [DTO]()
 
