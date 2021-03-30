@@ -1,4 +1,4 @@
-### Sample Code
+## Sample Code
 ```java
 @Controller
 @RequestMapping("/data-studio")
@@ -15,7 +15,7 @@ public class DataStudioController {
 ```
 ***
 
-### 작성시 주의 사항
+## 작성시 주의 사항
 1. controller는 로직을 구현하지 않고 서비스만 호출하거나, servlet 관련 사항들만 처리한다.  
    ex) HttpServletRequest, request의 헤더값 가져오기
 2. consumes과 produces에는 HTTP 페이지에 정의된 Content-type, Accept 표준값을 사용한다.  
