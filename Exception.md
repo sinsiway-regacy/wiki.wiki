@@ -17,3 +17,38 @@ public class ExceptionControllerAdvice {
     }
 }
 ```
+
+### 사용자 정의 Exception
+```java
+public class DynamicException extends RuntimeException{
+	static final long serialVersionUID = 1L;
+	private int code = 0;
+	private String message = "";
+	
+	public DynamicException(ErrorCodes error) {
+		super(error.getMessage());
+	   
+		this.code = error.getCode();
+		this.message = error.getMessage();
+	}
+	
+	public DynamicException(String message, int code) {
+		super(message);
+	   
+		this.code = code;
+		this.message = message;
+	}
+	
+	public JSONObject toJson() {
+		JSONObject error = new JSONObject();
+    	error.put("code", this.code);
+    	error.put("message", this.message);
+    	
+    	JSONObject result = new JSONObject();
+    	result.put("error", error);
+    	return result;
+	}
+}
+```
+
+> 특정 Exception을 상속받은 사용자 정의 class를 만들어 @ControllerAdvice에서 해당 Exception을 통합 처리 할 수 있다.
