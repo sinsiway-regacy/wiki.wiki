@@ -1,21 +1,21 @@
 ### Back-end Standards
 * [[개발 환경]]
-  - [[Version]](#Version)
-* [Controller](Controller)
+  - [Version](#Version)
+* [[Controller]]
   - [Sample Code](Controller#Sample-Code)
   - [작성시 유의 사항](Controller#작성시-유의-사항)
-* [Service](Service)
+* [[Service]]
   - [Sample Code](Service#Sample-Code)
   - [작성시 유의 사항](Service#작성시-유의-사항)
-* [DTO](DTO)
+* [[DTO]]
   - [Sample code](DTO#Sample-Code)
   - [작성시 유의 사항](DTO#작성시-유의-사항)
-* [HTTP](HTTP)
+* [[HTTP]]
   - [Method](HTTP#Method)
   - [Content-type](HTTP#Content-type)
   - [Accept](HTTP#Accept)
-* [Exception](Exception)
+* [[Exception]]
   - [통합 예외 처리](Exception#통합-예외-처리)
   - [사용자 정의 Exception](Exception#사용자-정의-Exception)
-* [REST API](REST-API)
+* [[REST API]]
   - [설계 규칙](REST-API#설계-규칙)
