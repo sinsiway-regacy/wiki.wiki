@@ -10,6 +10,7 @@
   - [작성시 유의 사항](Service#작성시-유의-사항)
 * [DTO](DTO)
   - [Sample code](DTO#Sample-Code)
+  - [작성시 유의 사항](DTO#작성시-유의-사항)
 * [HTTP](HTTP)
   - [Method](HTTP#Method)
   - [Content-type](HTTP#Content-type)
