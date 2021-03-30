@@ -1,3 +1,4 @@
+### sample code
 ```java
 @Controller
 @RequestMapping("/data-studio")
@@ -12,3 +13,7 @@ public class DataStudioController {
 	}
 }
 ```
+
+### consumes
+"application/json;charset=UTF-8" 한가지를 기본으로 한다.
+
