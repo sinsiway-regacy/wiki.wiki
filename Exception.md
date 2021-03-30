@@ -1,4 +1,4 @@
-### 통합 예외 처리(@ControllerAdvice)
+### 통합 예외 처리
 
 ```java
 @ControllerAdvice
