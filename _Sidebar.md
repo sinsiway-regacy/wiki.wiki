@@ -1,4 +1,4 @@
-### Back-end Standards
+### Back-end Standard
 * [[개발 환경]]
   - [Version](#Version)
 * [[Controller]]
