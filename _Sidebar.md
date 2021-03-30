@@ -7,5 +7,5 @@
 * [Service sample code](Service#sample-code)
 * [DTO sample code](DTO#sample-code)
 * [HTTP](HTTP)
-** [Method](HTTP#Method)
-** [Content-type](HTTP#Content-type)
+- [Method](HTTP#Method)
+- [Content-type](HTTP#Content-type)
