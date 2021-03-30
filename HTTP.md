@@ -5,8 +5,8 @@
 * POST : 자원 등록
 * DELETE : 자원 삭제
 
-### header: Content-type
+### Content-type
 "application/json;charset=UTF-8"
 
-### header: Acept
+### Acept
 "application/json;charset=UTF-8"
