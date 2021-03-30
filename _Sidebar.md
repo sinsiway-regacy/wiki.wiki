@@ -7,6 +7,7 @@
   - [작성시 유의 사항](Controller#작성시-유의-사항)
 * [Service](Service)
   - [Sample Code](Service#Sample-Code)
+  - [작성시 유의 사항](Service#작성시-유의-사항)
 * [DTO](DTO)
   - [Sample code](DTO#Sample-Code)
 * [HTTP](HTTP)
