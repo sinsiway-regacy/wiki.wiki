@@ -46,4 +46,4 @@ public class MonitorService{
 2. Service 메소드가 받는 파라미터는 Controller와 종속되지 않도록 한다.  
    ※ Servlet 관련 파라미터는 Service에 넘겨주지 않는다.
 3. Exception은 메소드에 throws 하거나, try catch, if등에서 throw 한다.  
-   ※ Object로 넘겨서 컨트롤러까지 끌고가서 처리하는게 아닌, 해당 부분에서 바로 throw하여 [통합 처리](Exception) 되도록한다.
+   ※ Object로 넘겨서 컨트롤러까지 끌고가서 처리하는게 아닌, 해당 부분에서 바로 throw하여 [통합 예외 처리](Exception#통합-예외-처리) 되도록한다.
