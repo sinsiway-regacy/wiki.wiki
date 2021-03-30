@@ -1,1 +1,2 @@
-Sinsiway Wiki
+Sinsiway Wiki 페이지 입니다.
+각종 개발 표준 및 회사내 지식들을 공유할 예정입니다.
