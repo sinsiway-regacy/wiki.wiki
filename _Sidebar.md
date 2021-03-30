@@ -2,10 +2,12 @@
 
 ### Spring
 
-* [Controller sample code](Controller#sample-code)
-* [Controller consume](Controller#consumes)
-* [Service sample code](Service#sample-code)
-* [DTO sample code](DTO#sample-code)
+* [Controller](Controller)
+  - [Sample Code](Controller#Sample-Code)
+* [Service](Service)
+  - [Sample Code](Service#Sample-Code)
+* [DTO](DTO)
+  - [Sample code](DTO#Sample-Code)
 * [HTTP](HTTP)
-- [Method](HTTP#Method)
-- [Content-type](HTTP#Content-type)
+  - [Method](HTTP#Method)
+  - [Content-type](HTTP#Content-type)
