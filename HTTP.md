@@ -8,5 +8,5 @@
 ### Content-type
 "application/json;charset=UTF-8"
 
-### Acept
+### Accept
 "application/json;charset=UTF-8"
