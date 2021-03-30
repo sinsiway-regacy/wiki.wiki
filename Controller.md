@@ -13,7 +13,6 @@ public class DataStudioController {
 	}
 }
 ```
-***
 
 ## 작성시 주의 사항
 1. controller는 로직을 구현하지 않고 서비스만 호출하거나, servlet 관련 사항들만 처리한다.  
