@@ -16,4 +16,5 @@
   - [Content-type](HTTP#Content-type)
   - [Accept](HTTP#Accept)
 * [Exception](Exception)
-  - [통합 예외 처리](Exception#통합-예외-처리(@ControllerAdvice))
+  - [통합 예외 처리](Exception#통합-예외-처리)
+  - [사용자 정의 Exception](Exception#사용자-정의-Exception)
