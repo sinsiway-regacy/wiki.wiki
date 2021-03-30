@@ -1,5 +1,3 @@
-### code
-
 ```java
 @Controller
 @RequestMapping("/data-studio")
