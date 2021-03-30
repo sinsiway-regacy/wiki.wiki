@@ -17,7 +17,7 @@ public class DataStudioController {
 
 ### 작성시 주의 사항
 1. controller는 로직을 구현하지 않고 서비스만 호출하거나, servlet 관련 사항들만 처리한다.  
-   <Strong style="color:red;">ex) HttpServletRequest, request의 헤더값 가져오기</Strong>
+   <span Style="color:#ededed;"> ex) HttpServletRequest, request의 헤더값 가져오기</span>
 2. consumes과 produces에는 HTTP 페이지에 정의된 Content-type, Accept 표준값을 사용한다.  
    ※ MediaType을 사용하지 않는 이유는 Spring 5.2 이상부터 deprecated
 3. return은 기본적으로 ResponseEntity<?>를 사용한다.
