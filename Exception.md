@@ -11,7 +11,7 @@ public class ExceptionControllerAdvice {
     	return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(ErrorCodes.NULL_POINTER_EXCEPTION.toJson());
     }
     
-	@ExceptionHandler(DynamicException.class)
+    @ExceptionHandler(DynamicException.class)
     public ResponseEntity<?> dynamicMsgException(DynamicException e) {
     	return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(e.toJson());
     }
