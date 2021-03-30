@@ -1,4 +1,4 @@
-### 샘플 코드
+### code
 
 ```java
 @Controller
