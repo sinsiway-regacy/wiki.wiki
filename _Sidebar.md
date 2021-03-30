@@ -12,4 +12,5 @@
 * [HTTP](HTTP)
   - [Method](HTTP#Method)
   - [Content-type](HTTP#Content-type)
-
+* [Exception](Exception)
+  - [통합 예외 처리](Exception#통합-예외-처리(@ControllerAdvice))
