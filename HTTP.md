@@ -10,3 +10,40 @@
 
 ### Accept
 "application/json;charset=UTF-8"
+
+### Request Body
+```java
+{
+    id: 10,
+    name: 'cuwon'
+}
+```
+
+### Response Body
+```java
+# 성공(기본)
+{
+    "data" : {
+        "id" : "1"
+    }
+}
+
+# 성공(예외)
+{
+    "success" : {
+        "code": 404 //사용자 지정 코드
+        "message": "id not found."
+    },
+    "data" : {
+        "id" : "1"
+    }
+}
+
+# 실패
+{
+    "error" : {
+        "code": 404 //사용자 지정 코드
+        "message": "id not found."
+    }
+}
+```
