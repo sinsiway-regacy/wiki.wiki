@@ -21,7 +21,7 @@
   - [Accept](HTTP#Accept)
 * [[Authentication]]
   - [Flow Diagram](Authentication#Flow-Diagram)
-  - [JWT Sample code](Authentication#JWT-Smaple-Code)
+  - [JWT Sample code](Authentication#JWT-Sample-Code)
 * [[Exception]]
   - [통합 예외 처리](Exception#통합-예외-처리)
   - [사용자 정의 Exception](Exception#사용자-정의-Exception)
