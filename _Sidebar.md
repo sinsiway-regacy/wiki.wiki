@@ -19,9 +19,9 @@
   - [Method](HTTP#Method)
   - [Content-type](HTTP#Content-type)
   - [Accept](HTTP#Accept)
-* [[Authorization]]
-  - [Flow Diagram](Authorization#Flow-Diagram)
-  - [JWT Sample code](Authorization#JWT-Smaple-Code)
+* [[Authentication]]
+  - [Flow Diagram](Authentication#Flow-Diagram)
+  - [JWT Sample code](Authentication#JWT-Smaple-Code)
 * [[Exception]]
   - [통합 예외 처리](Exception#통합-예외-처리)
   - [사용자 정의 Exception](Exception#사용자-정의-Exception)
