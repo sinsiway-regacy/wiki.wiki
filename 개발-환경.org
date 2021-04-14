@@ -3,7 +3,7 @@
     openjdk(java) : zulu 1.8.0_202
     aspectj : 1.6.10
     slf4j : 1.6.6
-<span style="color:yellow">노란 글씨입니다.</span>
+
 ### spring-boot-starter
 > ##### spring-boot-starter-parent : 2.3.4.RELEASE
 > ```Maven POM
