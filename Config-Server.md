@@ -1,7 +1,7 @@
 ### window 개발환경 셋팅
 
     1. '설치파일' 폴더 안에 rabbitmq 설치파일 실행 및 압축파일(elasticsearch, logstash, kibana) 압축해제
-<img src="https://user-images.githubusercontent.com/65210145/123022815-4f9aa700-d411-11eb-917d-b3a868ca768f.gif" width="85%" height="60%" >
+<img src="https://user-images.githubusercontent.com/65210145/123022815-4f9aa700-d411-11eb-917d-b3a868ca768f.gif" width="95%" height="65%" >
 
     2. 'http://localhost:15672/' 접속하여 guest/guest 로 입력하여 로그인
     3. 로그인 후 최초 매인화면 하단에 'Import definitions' 클릭하여 '설치파일' 폴더에 'rabbit_DESKTOP-G79566G_2021-6-18.json' 
