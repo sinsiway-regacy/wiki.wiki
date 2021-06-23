@@ -1,6 +1,6 @@
 ### window 개발환경 셋팅
 
-    1. '설치파일' 폴더 안에 rabbitmq 설치파일 실행 및 압축파일(elasticsearch, logstash, kibana) 압축해제
+    1. '설치파일' 폴더 안에 rabbitMQ 설치파일 실행 및 압축파일(elasticsearch, logstash, kibana) 압축해제
 <img src="https://user-images.githubusercontent.com/65210145/123022815-4f9aa700-d411-11eb-917d-b3a868ca768f.gif" width="95%" height="65%" >
 
     2. 'http://localhost:15672/' 접속하여 guest/guest 로 입력하여 로그인
