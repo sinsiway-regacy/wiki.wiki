@@ -1,4 +1,6 @@
 ## 전체 구성도
+![flow](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/flow.png)
+
 
 ## Cloud MSA Framework
 ### Spring Cloud Config
