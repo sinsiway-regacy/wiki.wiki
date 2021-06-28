@@ -2,6 +2,7 @@
 
 ## Cloud MSA Framework
 ### config-server
+![config-server](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/config-server.png)
 ```
 환경변수를 외부화(Git) 시켜 각 마이크로 서비스가 구동될때 해당 서버에서 설정 내용을 내려받아 초기화.  
 개발/테스트 환경 그리고 운영 환경에서까지 모든 환경 구성을 간편하게 관리 가능.  
@@ -10,11 +11,22 @@
 ```
 
 ### Service Discovery Server - Eureka
+![eureka-server](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/eureka.png)
 ```
-환경변수를 외부화(Git) 시켜 각 마이크로 서비스가 구동될때 해당 서버에서 설정 내용을 내려받아 초기화.  
-개발/테스트 환경 그리고 운영 환경에서까지 모든 환경 구성을 간편하게 관리 가능.  
-설정을 위한 별도의 서버를 구성하기 때문에 실행 중인 애플리케이션이 서버에서 설정 정보를 받아와 갱신.  
-빌드와 배포가 필요 없는 구조
+MSA 구조에서 서비스들은 동적으로 확장/축소를 반복하기 때문에 인스턴스의 상태를 동적으로 관리하는 서버가 필요.  
+Eureka 서버는 받은 정보를 가지고 일정 간격으로 상태를 체크, 해당 인스턴스를 관리.  
+서비스를 수평 확장할 때 IP정보에 대해 신경 쓸 필요가 없어짐. 
 ```
 
 ### Client side Load Balancer – Ribbon
+![ribbon](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/ribbon.png)
+```
+여기서 클라이언트의 의미는 PC나 모바일 단말기가 아닌 MSA에서 다른 서비스를 호출하는 클라이언트 서비스를 뜻함.  
+클라이언트 서비스는 부하 분산 알고리즘에 따라 서버 목록 중 하나를 선택하여 호출.  
+이때 서버 목록은 정적 리스트를 사용하면 되지만 앞에서 설명한 Eureka와 연동할 경우에는 동적 리스트도 가능.  
+
+※ **로드 밸런싱 알고리즘**
+- 순서대로 선택하는 Simple round robin  
+- 서버의 응답 시간에 따라 선택하는 Weighted response time  
+- 3회 연속 호출 실패 시 30초 동안 목록에서 제외시키는 Availability filtering 등
+```
