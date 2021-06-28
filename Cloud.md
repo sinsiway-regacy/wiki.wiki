@@ -39,10 +39,10 @@ Eureka 서버는 받은 정보를 가지고 일정 간격으로 상태를 체크
 - 3회 연속 호출 실패 시 30초 동안 목록에서 제외시키는 Availability filtering 등
 ```
 
-### 
-![ribbon](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/ribbon.png)
+### Integrated Session - Spring Session Data Redis
+![redis](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/redis.png)
 ```
-여기서 클라이언트의 의미는 PC나 모바일 단말기가 아닌 MSA에서 다른 서비스를 호출하는 클라이언트 서비스를 뜻함.  
-클라이언트 서비스는 부하 분산 알고리즘에 따라 서버 목록 중 하나를 선택하여 호출.  
-이때 서버 목록은 정적 리스트를 사용하면 되지만 앞에서 설명한 Eureka와 연동할 경우에는 동적 리스트도 가능.  
+MSA 환경에서 모듈 서비스들의 세션을 통합 관리 해주는 인 메모리 Data store.  
+Spring Session 과 연동 되어 동일 환경의 모듈 서비스들의 세션을 동일 세션으로 인식하게함.  
+클러스터링 기능 포함.
 ```
