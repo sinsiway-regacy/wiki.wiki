@@ -2,6 +2,7 @@
 * [[Cloud MSA 환경 구성]]
   - [Template Project](Template-Project)
   - [Config Server](Config-Server)
+  - [RabbitMQ](RabbitMQ)
   - [ELK](ELK)
 * [[Controller]]
   - [Sample Code](Controller#Sample-Code)
