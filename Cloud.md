@@ -76,7 +76,9 @@ Spring Session 과 연동 되어 동일 환경의 모듈 서비스들의 세션�
 ```
 
 ### Reference
-https://www.s-core.co.kr/insight/view/spring-cloud-netflix%EB%A1%9C-%EC%95%8C%EC%95%84%EB%B3%B4%EB%8A%94-microservices-architecture-msa%EC%99%80-%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4/ [인사이트]  
+https://www.s-core.co.kr/insight/view/spring-cloud-netflix%EB%A1%9C-%EC%95%8C%EC%95%84%EB%B3%B4%EB%8A%94-microservices-architecture-msa%EC%99%80-%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4/ [인사이트]
+https://spring.io/cloud [Spring Cloud]
+https://twofootdog.tistory.com/64 [두발로걷는개의 발자국] 
 https://madplay.github.io/post/spring-cloud-bus-example [오늘도 MadPlay!]  
 https://heowc.tistory.com/49 [허원철의 개발 블로그]  
 
