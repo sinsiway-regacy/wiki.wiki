@@ -41,6 +41,16 @@ Eureka 서버는 받은 정보를 가지고 일정 간격으로 상태를 체크
 - 3회 연속 호출 실패 시 30초 동안 목록에서 제외시키는 Availability filtering 등
 ```
 
+### API Gateway - Spring Cloud Gateway
+![gateway](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/gateway.png)
+```
+유입되는 모든 요청/응답이 통하기 때문에 인증/보안을 적용 용이함.
+URI에 따라 서비스 엔드포인트를 다르게 가져가는 동적 라우팅이 가능. 
+ex) 도메인 변경없이 레거시 시스템을 신규 시스템으로 점진적으로 교체해 나가는 작업이 수월함.
+모든 트래픽이 통하기 때문에 모니터링 시스템 구성이 단순해짐.
+동적 라우팅이 가능하므로 신규 스팩을 서비스 일부에만 적용하거나 트래픽을 점진적으로 늘려나가는 테스트를 수행이 수월함.
+```
+
 ### Integrated Session - Spring Session Data Redis
 ![redis](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/redis.png)
 ```
@@ -74,12 +84,12 @@ https://heowc.tistory.com/49 [허원철의 개발 블로그]
 ### plugin-server(front-end, common) - UI 플러그인 관리
 ```
 internal
-    petra-grid
-    petra-modal
-    ...
+	petra-grid
+	petra-modal
+	...
 external
-    jquery
-    ....
+	jquery
+	....
 ```
 
 ### studio-ui(front-end, web resource) - 화면 관련 리소스 
@@ -222,6 +232,23 @@ was
 getKey
 encrypt
 decrypt
+```
+
+### studio-etc(back-end) - 기타 미 분류 항목
+logging
+	sql
+	admin
+	policy
+	//schedule
+	
+session
+	timeout
+	
+shared-sql
+	create
+	read
+	update
+        delete
 ```
 
 ### studio-report(back-end) - 보고서, 공통 프로젝트로 전환 예정
