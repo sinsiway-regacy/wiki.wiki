@@ -48,3 +48,22 @@ MSA 환경에서 모듈 서비스들의 세션을 통합 관리 해주는 인 �
 Spring Session 과 연동 되어 동일 환경의 모듈 서비스들의 세션을 동일 세션으로 인식하게함.  
 클러스터링 기능 포함.
 ```
+
+### Centralized logging - ELK(Elastic Search, Logstash, Kibana)
+![elk](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/elk.png)
+```
+**E (Elastic Search)**
+분산형 RESTful 검색 및 분석 엔진.  
+정형, 비정형, 위치정보, 메트릭 등 원하는 방법으로 다양한 유형의 검색을 수행하고 결합 가능.
+표준 RESTful API와 JSON을 사용.
+
+**L (Logstash)**
+오픈소스 서버측 데이터 처리 파이프라인.
+다양한 소스에서 동시에 데이터를 수집하고 변환하여 자주 사용하는 Stash 보관소로 송신.
+
+**K (Kibana)**
+데이터를 시각적으로 탐색하고 실시간으로 분석.
+```
+
+## Reference
+https://heowc.tistory.com/49 [허원철의 개발 블로그]
