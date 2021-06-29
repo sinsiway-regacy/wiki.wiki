@@ -74,20 +74,158 @@ https://heowc.tistory.com/49 [허원철의 개발 블로그]
 ### plugin-server(front-end, common) - UI 플러그인 관리
 ```
 internal
-	petra-grid
-	petra-modal
-
-external 
+    petra-grid
+    petra-modal
+    ...
+external
+    jquery
+    ....
 ```
 
 ### studio-ui(front-end, web resource) - 화면 관련 리소스 
 ```
-
+css
+fonts
+images
+js
+views
 ```
 
 ### studio-editor(back-end) - SQL 편집기 관련
 ```
+jdbc driver
+	read
+	upload
+	delete
 
+connection
+	connect
+	disconnect
+	ping
+	test
+	
+object(navigation)
+	get
+		Schema
+		Table
+		View
+		Synonym
+		Sequence
+		Procedure
+		Package
+		Function
+		Trigger
+		Dblink
+		Job
+		Java
+		Table column
+		View column
+		Synonym column
+		Index
+		Partition
+		data
+		
+		Collection
+		User
+		Db
+		
+	auto script
+		Select
+		Insert
+		Update
+		Delete
+		create
+		
+	edit data
+	template
+execute
+	sql
+	sql plan
+	
+transaction
+	start
+	stop
+	commit
+	rollback
+	used
+	
+auto complete
+	schema
+	table
+	column
 ```
 
+### studio-dbms(back-end) - DBMS 접속 관리
+```
+create
+read
+update
+delete
+사용자/조직/dbms별 접근 관리
+```
 
+### studio-user(back-end) - 사용자/조직
+```
+user
+	create
+	read
+	update
+		password
+		asign admin 
+		active
+		notify update
+	
+	delete
+	
+org
+	create
+	read
+	update
+	Delete
+	
+import(excel)
+export(excel)
+```
+
+### studio-proxy(back-end) - Proxy API
+```
+create
+read
+update
+delete
+call api
+```
+
+### studio-job(back-end) - 작업 스케줄
+```
+create
+read
+update
+delete
+start
+end
+```
+
+### studio-monitor(back-end) - 모니터링
+```
+was 
+	cpu
+	memory
+	disk
+	network
+	//session
+	//logdb
+```
+
+### studio-cipher(back-end) - 암/복호화, 키발급 관련
+```
+getKey
+encrypt
+decrypt
+```
+
+### studio-report(back-end) - 보고서, 공통 프로젝트로 전환 예정
+```
+preview
+download
+```
