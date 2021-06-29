@@ -10,7 +10,7 @@
 <img src="https://user-images.githubusercontent.com/65210145/123250876-8a8dff00-d525-11eb-8e74-1195bbefd320.gif" width="95%" height="65%" >
 
     4. 'cloud/download'경로로 이동하여 'rabbitmq-server-3.8.16.exe' 설치
-<img src="https://user-images.githubusercontent.com/65210145/123617676-76f2d900-d842-11eb-9d87-7dee8141d25f.gif" width="95%" height="65%" >
+<img src="https://user-images.githubusercontent.com/65210145/123720670-9b40cb00-d8bf-11eb-9b52-abc4f664b9f1.gif" width="95%" height="65%" >
 
     5. 시작 - RabbitMQ Server - Command Prompt (sbin dir) 실행
     6. console창에 'rabbitmq-plugins enable rabbitmq_management' 입력
