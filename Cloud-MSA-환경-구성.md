@@ -13,7 +13,7 @@
 ```
 
 ### Message Broker - RabbitMQ
-![cloud-bus](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/rabbitmq.png){: width="100" height="100"}
+![cloud-bus](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/rabbitmq.png)
 ```
 앞서 설정한 config server는 모든 클라이언트에 /actuator/refresh 와 같은 엔드 포인트를 호출하는 단점이 있음.  
 MSA 환경에서 연결된 모든 모듈 서비스들에 대한 정보를 한번에 갱신할 수 도있도록 하는 메시지 브로커.  
