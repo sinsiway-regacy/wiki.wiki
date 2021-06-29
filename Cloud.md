@@ -3,7 +3,7 @@
 
 
 ## Cloud MSA Framework
-### Spring Cloud Config
+### Config Server - Spring Cloud Config
 ![config-server](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/config-server.png)
 ```
 환경변수를 외부화(Git) 시켜 각 마이크로 서비스가 구동될때 해당 서버에서 설정 내용을 내려받아 초기화.  
@@ -12,7 +12,7 @@
 빌드와 배포가 필요 없는 구조
 ```
 
-### Spring Cloud Bus - RabbitMQ
+### Message Broker - RabbitMQ
 ![cloud-bus](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/rabbitmq.png){: width="100" height="100"}
 ```
 앞서 설정한 config server는 모든 클라이언트에 /actuator/refresh 와 같은 엔드 포인트를 호출하는 단점이 있음.  
@@ -20,7 +20,7 @@ MSA 환경에서 연결된 모든 모듈 서비스들에 대한 정보를 한번
 또한, 로깅 부분에서도 메시지 큐를 이용하여 ELK와 커뮤니케이션을 담당.(로깅 프레임워크 에서 보안 설명)
 ```
 
-### Service Discovery Server - Eureka
+### Service Discovery - Eureka
 ![eureka-server](https://github.com/sinsiway/wiki/blob/main/web_framework/Images/eureka.png)
 ```
 MSA 구조에서 서비스들은 동적으로 확장/축소를 반복하기 때문에 인스턴스의 상태를 동적으로 관리하는 서버가 필요.  
