@@ -82,7 +82,7 @@ https://twofootdog.tistory.com/64 [두발로걷는개의 발자국]
 https://madplay.github.io/post/spring-cloud-bus-example [오늘도 MadPlay!]  
 https://heowc.tistory.com/49 [허원철의 개발 블로그]  
 
-## Petra Studio Module Service
+## Module Service 분할 예제 - data studio
 ### plugin-server(front-end, common) - UI 플러그인 관리
 ```
 internal
